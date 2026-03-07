@@ -5,7 +5,7 @@ public class Practice {
         System.out.print("Szia Világ! ");
         System.out.println("Én programozó vagyok");
         Scanner scanner = new Scanner(System.in);
-        System.out.println("Kérek egy számot:");
+        System.out.println("Kérek egy számot: ");
         int szam1 =scanner.nextInt();
         System.out.println("Kérek még egy számot:");
         int szam2 =scanner.nextInt();

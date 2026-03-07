@@ -2,6 +2,7 @@ import java.util.Scanner;
 
 public class Practice {
     static void main() {
+        //Számológép konzol app magyar nyelven
         System.out.print("Szia Világ! ");
         System.out.println("Én programozó vagyok");
         Scanner scanner = new Scanner(System.in);

@@ -4,7 +4,7 @@ public class Practice {
     static void main() {
         //Számológép konzol app magyar nyelven
         System.out.print("Szia Világ! ");
-        System.out.println("Én egy számológép alkalmazás vagyok");
+        System.out.println("Én egy számológép alkalmazás vagyok.");
         Scanner scanner = new Scanner(System.in);
         System.out.println("Kérek egy számot: ");
         int szam1 =scanner.nextInt();
